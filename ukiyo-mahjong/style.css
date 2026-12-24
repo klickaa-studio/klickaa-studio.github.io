@@ -10,3 +10,4 @@ p{margin:0 0 12px}
 a{color:#a83220}
 .note{color:#5e554c;font-size:15px;margin:4px 0 0}
 footer{margin-top:44px;padding-top:16px;border-top:1px solid #d3c49f;font-size:15px;color:#5e554c}
+@media (max-width: 480px) { header { gap: 14px; } header img { width: 56px; height: 56px; } h1 { font-size: 21px; } header > div { min-width: 0; overflow-wrap: break-word; } }
